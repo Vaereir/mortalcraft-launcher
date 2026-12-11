@@ -60,6 +60,11 @@ launcher writes what it did to `~/.config/Mortalcraft/launcher.log`. It needs a 
 
 ## Credits
 
+The extra looks at character creation are the [Appearance Expansion](https://github.com/PlayerEleven-11/WoW-Appearance-Expansion)
+(0.3.0-beta): artwork by Frency, Quarrion and other artists of the Turtle WoW team (one of whom prefers to stay
+anonymous), adapted for 3.3.5a by PlayerEleven. The art belongs to its creators. If you made any of it and don't want
+it here, say so on that project's page and it comes out.
+
 The optional Vulkan renderer is [DXVK](https://github.com/doitsujin/dxvk) by Philip Rebohle and its contributors,
 shipped unchanged under its zlib licence (`dxvk-LICENSE.txt` in each release).
 
