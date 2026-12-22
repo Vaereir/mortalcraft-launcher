@@ -65,6 +65,14 @@ The extra looks at character creation are the [Appearance Expansion](https://git
 anonymous), adapted for 3.3.5a by PlayerEleven. The art belongs to its creators. If you made any of it and don't want
 it here, say so on that project's page and it comes out.
 
+The bard's lute is cut from
+["Est-çe Mars (Renaissance lute)"](https://commons.wikimedia.org/wiki/File:ANONYMOUS_-_Est-%C3%A7e_Mars_%28Renaissance_lute%29.webm),
+played by David Hernández Romero ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)), and the bard's drum from
+["Bodhran irish drum - celtic signature"](https://freesound.org/people/pogmothoin/sounds/401299/) by pogmothoin
+([www.kickblue22.com](http://www.kickblue22.com), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Both were
+shortened, filtered and given an echo. The flute is by piermic and the horn by Hedmarking, both given to the public
+domain on Freesound.
+
 The optional Vulkan renderer is [DXVK](https://github.com/doitsujin/dxvk) by Philip Rebohle and its contributors,
 shipped unchanged under its zlib licence (`dxvk-LICENSE.txt` in each release).
 
