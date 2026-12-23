@@ -65,6 +65,12 @@ The extra looks at character creation are the [Appearance Expansion](https://git
 anonymous), adapted for 3.3.5a by PlayerEleven. The art belongs to its creators. If you made any of it and don't want
 it here, say so on that project's page and it comes out.
 
+Tel'Abim, Gillijim's Isle, Lapidis Isle, Balor and Mount Hyjal, with their buildings, creatures and gear, are the work of the
+artists and builders of Turtle WoW, adapted for 3.3.5a. The troll shoulders and the totem are signed by
+Alastor Strix'Efuartus; the other files don't name who made them. Much of it is built from Blizzard Entertainment's own art. The
+art belongs to its creators. If you made any of it and don't want it here, say so under
+[Issues](https://github.com/Vaereir/mortalcraft-launcher/issues) and it comes out.
+
 The bard's lute is cut from
 ["Est-çe Mars (Renaissance lute)"](https://commons.wikimedia.org/wiki/File:ANONYMOUS_-_Est-%C3%A7e_Mars_%28Renaissance_lute%29.webm),
 played by David Hernández Romero ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)), and the bard's drum from
