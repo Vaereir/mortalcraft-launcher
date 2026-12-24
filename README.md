@@ -71,13 +71,16 @@ Alastor Strix'Efuartus; the other files don't name who made them. Much of it is 
 art belongs to its creators. If you made any of it and don't want it here, say so under
 [Issues](https://github.com/Vaereir/mortalcraft-launcher/issues) and it comes out.
 
-The bard's lute is cut from
+In releases before the seventh update of 23 December 2026, the bard's lute was cut from
 ["Est-çe Mars (Renaissance lute)"](https://commons.wikimedia.org/wiki/File:ANONYMOUS_-_Est-%C3%A7e_Mars_%28Renaissance_lute%29.webm),
 played by David Hernández Romero ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)), and the bard's drum from
 ["Bodhran irish drum - celtic signature"](https://freesound.org/people/pogmothoin/sounds/401299/) by pogmothoin
 ([www.kickblue22.com](http://www.kickblue22.com), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Both were
-shortened, filtered and given an echo. The flute is by piermic and the horn by Hedmarking, both given to the public
-domain on Freesound.
+shortened, filtered and given an echo. Neither is in the game any more. One line of the bard's, a woman's "You've got no chance", is
+["youve_got_no_chance.wav"](https://freesound.org/people/tim.kahn/sounds/80678/) by tim.kahn
+([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), cut, filtered and set over drums and horns. The other instruments
+and voices were given to the public domain on Freesound, most of the instruments by sgossner (Versilian Studios Chamber
+Orchestra 2, Community Edition).
 
 The optional Vulkan renderer is [DXVK](https://github.com/doitsujin/dxvk) by Philip Rebohle and its contributors,
 shipped unchanged under its zlib licence (`dxvk-LICENSE.txt` in each release).
