@@ -65,10 +65,10 @@ The extra looks at character creation are the [Appearance Expansion](https://git
 anonymous), adapted for 3.3.5a by PlayerEleven. The art belongs to its creators. If you made any of it and don't want
 it here, say so on that project's page and it comes out.
 
-Tel'Abim, Gillijim's Isle, Lapidis Isle, Balor and Mount Hyjal, with their buildings, creatures and gear, are the work of the
+Tel'Abim, Gillijim's Isle, Lapidis Isle, Balor, Mount Hyjal and Gilneas, with their buildings, creatures and gear, are the work of the
 artists and builders of Turtle WoW, adapted for 3.3.5a. The troll shoulders and the totem are signed by
-Alastor Strix'Efuartus; the other files don't name who made them. Much of it is built from Blizzard Entertainment's own art. The
-art belongs to its creators. If you made any of it and don't want it here, say so under
+Alastor Strix'Efuartus; the other files don't name who made them. Much of it is built from Blizzard Entertainment's own art, and some files are
+Blizzard's as they stand. The art belongs to its creators. If you made any of it and don't want it here, say so under
 [Issues](https://github.com/Vaereir/mortalcraft-launcher/issues) and it comes out.
 
 In releases before the seventh update of 23 December 2026, the bard's lute was cut from
