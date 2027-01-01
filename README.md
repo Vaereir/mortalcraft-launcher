@@ -5,7 +5,7 @@ Mortalcraft is a World of Warcraft 3.3.5a server that is being tested. You can o
 ## What you need
 
 - An invitation: an account name, a password and the server's address.
-- Your own copy of World of Warcraft 3.3.5a (build 12340, English). Use a separate copy for Mortalcraft, because
+- Your own copy of World of Warcraft 3.3.5a (build 12340). If it isn't in English, the launcher can add the English files to it. Use a separate copy for Mortalcraft, because
   its files change the game.
 
 ## Getting started
